@@ -31,6 +31,10 @@ The map view projects all 3072-dimensional embedding vectors down to 2D using PC
 
 PCA preserves global structure (large cluster separations) but loses fine-grained local distances. It runs in milliseconds in the browser, which is why it can recompute every time the seed changes. See [`docs/concepts/embedding-map.md`](docs/concepts/embedding-map.md) for a step-by-step explanation.
 
+![Embedding map — "apple" seed](docs/apple.jpg)
+
+*Searching for "apple" in the embedding map (dark mode). The yellow dot is the seed. The green dot to its right is `apple_crunch.wav` — a cross-modal match the model finds semantically related. The image cluster (purple dots, left) is spatially separated from the text/audio cluster, showing how PCA exposes the structural difference between visual and language-based embeddings. Non-matching items are faded.*
+
 ---
 
 ## Run locally
